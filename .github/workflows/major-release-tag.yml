@@ -6,6 +6,6 @@ on:
 
 jobs:
   run:
-    uses: Friedinger/release-workflow/.github/workflows/action-major-release-tag.yml@636db8fd68730320e3d91ac2523393695fc1ada5 # v1.1.0
+    uses: Friedinger/release-workflow/.github/workflows/action-major-release-tag.yml@d3939006f9832443e8512ca757ec9cd603ac3a6e # v1.2.0
     permissions:
       contents: write
