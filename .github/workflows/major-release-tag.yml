@@ -4,6 +4,10 @@ on:
   release:
     types: [published]
 
+concurrency:
+  group: ${{ github.workflow }}
+  queue: max
+
 jobs:
   run:
     uses: Friedinger/release-workflow/.github/workflows/action-major-release-tag.yml@15c535947c4ead9a7cf593ed048385c4c797496e # v2.0.0
