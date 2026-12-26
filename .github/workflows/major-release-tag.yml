@@ -10,6 +10,6 @@ concurrency:
 
 jobs:
   run:
-    uses: Friedinger/release-workflow/.github/workflows/action-major-release-tag.yml@15c535947c4ead9a7cf593ed048385c4c797496e # v2.0.0
+    uses: Friedinger/release-workflow/.github/workflows/action-major-release-tag.yml@f409ee2b45968f91d5d9e83357338ca3b22278a7 # v2.1.0
     permissions:
       contents: write
