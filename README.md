@@ -27,7 +27,7 @@ Add this action to your workflow after your build and artifact upload steps:
 
 ```yaml
 - name: Post artifact links to PR
-  uses: RubberDuckCrew/artifact2pr@v1
+  uses: RubberDuckCrew/artifact2pr@1e5d3d7fcc653145599eafb20d56506e7582fbd6 # v1.1.3
   with:
     github-token: ${{ secrets.GITHUB_TOKEN }}
     comment-heading: "📦 **Build Artifacts**"
@@ -55,20 +55,20 @@ jobs:
       pull-requests: write
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Build
         run: |
           echo "Build your project here"
 
       - name: Upload Artifact
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: my-artifact
           path: ./path/to/artifact
 
       - name: Post artifact links to PR
-        uses: RubberDuckCrew/artifact2pr@v1
+        uses: RubberDuckCrew/artifact2pr@1e5d3d7fcc653145599eafb20d56506e7582fbd6 # v1.1.3
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           comment-heading: "📦 **Build Artifacts**"
