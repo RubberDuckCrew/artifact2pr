@@ -25,6 +25,8 @@ jobs:
   build:
     name: Build Action
     uses: Friedinger/node-action-workflow/.github/workflows/action-build.yml@2d53607f09cd5b26a548a7a7a09ffca7328e1c09 # v1.0.0
+    with:
+      forbid-dist-changes: true
 
   test:
     name: Test Action
