@@ -81,6 +81,17 @@ jobs:
 - Artifact download links require appropriate repository permissions.
 - Artifacts are available for a limited time (default: 90 days).
 
+## Development
+
+```sh
+npm install
+npm run lint
+npm test
+npm run build
+```
+
+The `dist/` output is committed by CI on `main`, so don't commit it yourself.
+
 ## License
 
-[MIT](LICENSE)
+This project is licensed under the [MIT License](LICENSE).
